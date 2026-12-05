@@ -599,6 +599,11 @@
             document.getElementById("btn-increment")?.click();
         }
     });
+        document.addEventListener("keydown", (e) => {
+    if (e.key === "F13") {
+        document.getElementById("btn-increment")?.click();
+    }
+});
     </script>
 </body>
 </html>
