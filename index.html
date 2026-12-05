@@ -593,5 +593,12 @@
         // Start aplikacji po załadowaniu DOM
         window.addEventListener('DOMContentLoaded', loadState);
     </script>
+    <script>
+    window.addEventListener("message", (event) => {
+        if (event.data === "STREAM_DECK_INCREMENT") {
+            document.getElementById("btn-increment")?.click();
+        }
+    });
+    </script>
 </body>
 </html>
